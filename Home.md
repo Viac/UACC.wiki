@@ -12,4 +12,4 @@ The calculation is performed on the basis of the legislation of Ukraine, valid o
 * [Customs tariff](http://zakon4.rada.gov.ua/laws/show/584%D0%B1-18/print1421277143615421)
 * [Law of Ukraine "On measures to stabilize the balance of payments"](http://zakon2.rada.gov.ua/laws/show/2755-17/print1423175599578849)
 
-Also, you it has a sence to met [definition of terms]([definition of terms]) in project 
+Also, you it has a sence to met [definition of terms](https://github.com/Viac/UACC/wiki/Definition-of-terms) in project 
