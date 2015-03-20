@@ -8,6 +8,8 @@ To determine the exact price of customs clearance, please contact directly to th
 
 The calculation is performed on the basis of the legislation of Ukraine, valid on 19.03.2015 (official documents, Ukrainian):
 
-Tax code
-Customs tariff
-Law of Ukraine "On measures to stabilize the balance of payments"
+* [Tax code](http://zakon2.rada.gov.ua/laws/show/2755-17/print1423175599578849)
+* [Customs tariff](http://zakon4.rada.gov.ua/laws/show/584%D0%B1-18/print1421277143615421)
+* [Law of Ukraine "On measures to stabilize the balance of payments"](http://zakon2.rada.gov.ua/laws/show/2755-17/print1423175599578849)
+
+Also, you it has a sence to met [definition of terms]([definition of terms]) in project 
